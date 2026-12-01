@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/tilion-typing-still.webp">
-    <img src="./assets/tilion-typing.webp" alt="Ivan Reznikov. Applied ML and LLM systems. ITMO University. 21+ hackathons and six podium finishes with nedovost. A rotating 3D globe from Tilion accompanies a typing animation about applied ML, offline coding agents, and lunar terrain." width="900">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/tilion-profile-still.webp">
+    <img src="./assets/tilion-profile.webp" alt="Ivan Reznikov. Applied ML and LLM systems. ITMO University. 30+ hackathons and six podium finishes with nedovost. A rotating 3D globe from Tilion accompanies a typing animation about applied ML, offline coding agents, and lunar terrain." width="900">
   </picture>
 </p>
 
@@ -10,16 +10,11 @@
   <a href="https://github.com/IR630/mts"><strong>See LocalScript</strong></a>
 </p>
 
-I build systems that extract structured data from documents and generate code that can run and be checked locally. I also work on ranking and build computer graphics projects in C++.
+I’m the captain of [nedovost.org](https://nedovost.org/), a hackathon team. I build systems that extract structured data from documents and generate code that can run and be checked locally. I also work on ranking and build computer graphics projects in C++.
 
 ## Hackathon results
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/podium-still.webp">
-  <img src="./assets/podium.svg" alt="Six podium finishes with nedovost: two first places, one second place, and three third places." width="900">
-</picture>
-
-I can trace **at least 21 distinct hackathons** across my GitHub projects and team records. With [nedovost](https://nedovost.org/team/ir6), I have **11 documented appearances across 10 events**, including **six podium finishes** and **RUB 1.1 million in team prize money**.
+I’ve participated in **30+ hackathons**. With [nedovost.org](https://nedovost.org/team/ir6), I have **11 documented appearances across 10 events**, including **six podium finishes** and **RUB 1.1 million in team prize money**.
 
 | Event | Project | Result |
 | --- | --- | --- |
