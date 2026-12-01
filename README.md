@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="https://tilion.nedovost.org/"><strong>Launch Tilion</strong></a> ·
-  <a href="https://github.com/IR630/datacon_2026"><strong>Explore ChemX SelTox</strong></a> ·
   <a href="https://github.com/IR630/mts"><strong>See LocalScript</strong></a>
 </p>
 
@@ -32,9 +31,9 @@ I can trace **at least 21 distinct hackathons** across my GitHub projects and te
 | [Ozon Hackathon](https://nedovost.org/projects/ozon-sorting) | ROS 2 robotic sorting cell | Participant |
 
 <details>
-<summary>11 more events documented on GitHub</summary>
+<summary>More events documented on GitHub</summary>
 
-NASA Space Apps Challenge, DataCon, MTS LowCode, Tender Hack, MGIMO × AI Challenge, Lenta Tech Life Hack, Alfa Future, MOEX AI Hackathon, NSU openJiuwen Hackathon, Rascar Hack, and Neftekod 2.0.
+NASA Space Apps Challenge, MTS LowCode, Tender Hack, MGIMO × AI Challenge, Lenta Tech Life Hack, Alfa Future, MOEX AI Hackathon, NSU openJiuwen Hackathon, Rascar Hack, and Neftekod 2.0.
 
 </details>
 
@@ -45,17 +44,6 @@ NASA Space Apps Challenge, DataCon, MTS LowCode, Tender Hack, MGIMO × AI Challe
 A lunar south pole landing planner. It uses NASA terrain and ephemeris data to compare sunlight and Earth visibility across sites and dates. The banner uses Tilion's 3D globe with [NASA LRO terrain and imagery](https://svs.gsfc.nasa.gov/4720/).
 
 [Live demo](https://tilion.nedovost.org/) · [Source code](https://github.com/IR630/tilion)
-
-### ChemX SelTox · DataCon 2026
-
-A pipeline that extracts chemical data from research PDFs. It reached **0.1921 Macro-F1** on SelTox, **4.2×** the published single-agent baseline.
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/chemx-still.webp">
-  <img src="./assets/chemx.svg" alt="ChemX SelTox Macro-F1. Published baseline 0.0454. Our pipeline 0.1921." width="900">
-</picture>
-
-[Source code and reproduction details](https://github.com/IR630/datacon_2026)
 
 ### More hackathon projects
 
