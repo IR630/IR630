@@ -1,16 +1,36 @@
-# Ivan Reznikov
+<p align="center">
+  <img src="./assets/orbit.svg" alt="Ivan Reznikov. Applied ML and LLM systems. ITMO University. 20+ hackathons." width="900">
+</p>
 
-Applied ML and LLM systems · ITMO University · Saint Petersburg
+<p align="center">
+  <a href="https://tilion.nedovost.org/"><strong>Launch Tilion</strong></a> ·
+  <a href="https://github.com/IR630/datacon_2026"><strong>Explore ChemX SelTox</strong></a> ·
+  <a href="https://github.com/IR630/mts"><strong>See LocalScript</strong></a>
+</p>
 
-I build systems that extract structured data from documents and generate code that can run and be checked locally. I also work on ranking and build computer graphics projects in C++. I've taken part in 20+ hackathons.
+I build systems that extract structured data from documents and generate code that can run and be checked locally. I also work on ranking and build computer graphics projects in C++.
 
-## Hackathon projects
+## Hackathon highlights
 
-- **NASA Space Apps Challenge 2026 · [Tilion](https://github.com/IR630/tilion)** — A lunar south pole landing planner. Uses NASA terrain and ephemeris data to compare sunlight and Earth visibility across sites and dates. [Live demo](https://tilion.nedovost.org/)
-- **DataCon 2026 · [ChemX SelTox](https://github.com/IR630/datacon_2026)** — A pipeline that extracts chemical data from research PDFs. Reached 0.1921 Macro-F1 on SelTox, 4.2× the published single-agent baseline of 0.0454.
+### Tilion · NASA Space Apps Challenge 2026
+
+A lunar south pole landing planner. Uses NASA terrain and ephemeris data to compare sunlight and Earth visibility across sites and dates.
+
+[Live demo](https://tilion.nedovost.org/) · [Source code](https://github.com/IR630/tilion)
+
+### ChemX SelTox · DataCon 2026
+
+A pipeline that extracts chemical data from research PDFs. It reached **0.1921 Macro-F1** on SelTox, **4.2×** the published single-agent baseline.
+
+<img src="./assets/chemx.svg" alt="ChemX SelTox Macro-F1. Published baseline 0.0454. Our pipeline 0.1921." width="900">
+
+[Source code and reproduction details](https://github.com/IR630/datacon_2026)
+
+### More hackathon projects
+
 - **[LocalScript](https://github.com/IR630/mts)** — An offline Lua coding agent. Plans changes, generates scripts, and uses sandbox feedback to correct errors.
-- **Ozon Hackathon · [Robotic Sorting Cell](https://github.com/IR630/ozon)** — Simulated a sorting line in ROS 2 and Gazebo. Two RGB-D cameras measure items so the controller can route them by size and shape.
-- **Tender Hack · [Marketplace Price Aggregator](https://github.com/IR630/tender_hack)** — Queries marketplaces in parallel and ranks product matches with ML.
+- **[Robotic Sorting Cell](https://github.com/IR630/ozon)** · Ozon Hackathon — A simulated ROS 2 and Gazebo sorting line. Two RGB-D cameras measure items for routing by size and shape.
+- **[Marketplace Price Aggregator](https://github.com/IR630/tender_hack)** · Tender Hack — Queries marketplaces in parallel and ranks product matches with ML.
 
 ## Other projects
 
