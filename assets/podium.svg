@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="138" viewBox="0 0 900 138">
+  <title>Hackathon podiums with nedovost: two first places, one second place, and three third places</title>
+  <style>
+    .medal { animation: arrive 700ms cubic-bezier(.23, 1, .32, 1) both; }
+    .silver { animation-delay: 180ms; }
+    .bronze { animation-delay: 360ms; }
+    @keyframes arrive {
+      from { transform: translateY(11px); opacity: .35; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) { .medal { animation: none; } }
+  </style>
+
+  <defs>
+    <g id="coin">
+      <circle r="35" fill="currentColor" fill-opacity=".09" stroke="currentColor" stroke-opacity=".8" />
+      <circle r="28" fill="none" stroke="currentColor" stroke-opacity=".24" />
+    </g>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="136" rx="17" fill="#171526" stroke="#474264" />
+  <path d="M300 29v80m300-80v80" stroke="#474264" />
+  <g font-family="Inter, Arial, sans-serif">
+    <g class="medal" color="#ffd2ad">
+      <use href="#coin" x="70" y="69" />
+      <text x="70" y="79" text-anchor="middle" fill="currentColor" font-size="27" font-weight="800">1st</text>
+      <text x="124" y="82" fill="#fff6ef" font-size="34" font-weight="750">2 wins</text>
+    </g>
+    <g class="medal silver" color="#d5ddf6">
+      <use href="#coin" x="370" y="69" />
+      <text x="370" y="79" text-anchor="middle" fill="currentColor" font-size="27" font-weight="800">2nd</text>
+      <text x="424" y="81" fill="#fff6ef" font-size="29" font-weight="750">1 runner-up</text>
+    </g>
+    <g class="medal bronze" color="#eab6a0">
+      <use href="#coin" x="670" y="69" />
+      <text x="670" y="79" text-anchor="middle" fill="currentColor" font-size="27" font-weight="800">3rd</text>
+      <text x="724" y="81" fill="#fff6ef" font-size="28" font-weight="750">3 finishes</text>
+    </g>
+  </g>
+</svg>
