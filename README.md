@@ -45,9 +45,9 @@ A lunar south pole landing planner. It uses NASA terrain and ephemeris data to c
 
 [Live demo](https://tilion.nedovost.org/) · [Source code](https://github.com/IR630/tilion)
 
-### openJiuwen Challenge 2026 · AI agent under a fixed token budget
+### openJiuwen Challenge 2026 · 2nd place
 
-I helped build an agent for programming, math, data analysis, and information retrieval tasks. It used deterministic solvers for familiar tasks and reserved model calls for unfamiliar ones.
+I helped build an agent that solved programming, math, data analysis, and information retrieval tasks under a fixed token budget. It used deterministic solvers for familiar tasks and reserved model calls for unfamiliar ones.
 
 In our local Docker evaluation, the agent scored **243/247 points** using **51,548 of 100,000 budget units**.
 
