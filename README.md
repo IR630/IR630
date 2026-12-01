@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/tilion-banner-still.webp">
-    <img src="./assets/tilion-banner.webp" alt="Ivan Reznikov. Applied ML and LLM systems. ITMO University. 21+ hackathons and six podium finishes with nedovost. The Tilion lunar globe rotates." width="900">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/tilion-showcase-still.webp">
+    <img src="./assets/tilion-showcase.webp" alt="Ivan Reznikov. Applied ML and LLM systems. ITMO University. 21+ hackathons and six podium finishes with nedovost. Tilion’s 3D lunar globe makes a full rotation." width="900">
   </picture>
 </p>
 
