@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236">
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236">
   <title>ChemX SelTox Macro-F1 · 0.1921 vs 0.0454</title>
   <style>
     .bar { transform-origin: 254px 0; animation: reveal 1.2s cubic-bezier(.23, 1, .32, 1) both; }
     .pipeline { animation-delay: .18s; }
     @keyframes reveal { from { transform: scaleX(.24); opacity: .62; } }
+    #still:target .bar { animation: none; }
     @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
   </style>
 
