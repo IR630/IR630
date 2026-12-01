@@ -33,7 +33,7 @@ I’ve participated in **30+ hackathons**. With [nedovost.org](https://nedovost.
 <details>
 <summary>More events documented on GitHub</summary>
 
-NASA Space Apps Challenge, MTS LowCode, Tender Hack, MGIMO × AI Challenge, Lenta Tech Life Hack, Alfa Future, MOEX AI Hackathon, NSU openJiuwen Hackathon, Rascar Hack, and Neftekod 2.0.
+NASA Space Apps Challenge, MTS LowCode, Tender Hack, MGIMO × AI Challenge, Lenta Tech Life Hack, Alfa Future, MOEX AI Hackathon, Rascar Hack, and Neftekod 2.0.
 
 </details>
 
@@ -44,6 +44,14 @@ NASA Space Apps Challenge, MTS LowCode, Tender Hack, MGIMO × AI Challenge, Lent
 A lunar south pole landing planner. It uses NASA terrain and ephemeris data to compare sunlight and Earth visibility across sites and dates. The banner uses Tilion's 3D globe with [NASA LRO terrain and imagery](https://svs.gsfc.nasa.gov/4720/).
 
 [Live demo](https://tilion.nedovost.org/) · [Source code](https://github.com/IR630/tilion)
+
+### openJiuwen Challenge 2026 · AI agent under a fixed token budget
+
+I helped build an agent for programming, math, data analysis, and information retrieval tasks. It used deterministic solvers for familiar tasks and reserved model calls for unfamiliar ones.
+
+In our local Docker evaluation, the agent scored **243/247 points** using **51,548 of 100,000 budget units**.
+
+[Challenge site](https://techarena2026.ru/open-jiuwen-challenge)
 
 ### More hackathon projects
 
