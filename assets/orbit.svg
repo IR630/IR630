@@ -1,4 +1,4 @@
-<svg id="still" xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340">
   <title>Ivan Reznikov · Applied ML and LLM systems</title>
   <defs>
     <linearGradient id="space" x2="1" y2="1" gradientUnits="objectBoundingBox">
@@ -31,7 +31,6 @@
     .signal { animation: glow 3s ease-in-out infinite alternate; }
     @keyframes orbit { to { transform: rotate(360deg); } }
     @keyframes glow { from { opacity: .52; } to { opacity: 1; } }
-    #still:target .beacon, #still:target .halo, #still:target .signal { animation: none; }
     @media (prefers-reduced-motion: reduce) {
       .beacon, .halo, .signal { animation: none; }
     }

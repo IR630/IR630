@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/orbit.svg#still">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/orbit-still.webp">
     <img src="./assets/orbit.svg" alt="Ivan Reznikov. Applied ML and LLM systems. ITMO University. 20+ hackathons." width="900">
   </picture>
 </p>
@@ -26,7 +26,7 @@ A lunar south pole landing planner. Uses NASA terrain and ephemeris data to comp
 A pipeline that extracts chemical data from research PDFs. It reached **0.1921 Macro-F1** on SelTox, **4.2×** the published single-agent baseline.
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/chemx.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/chemx-still.webp">
   <img src="./assets/chemx.svg" alt="ChemX SelTox Macro-F1. Published baseline 0.0454. Our pipeline 0.1921." width="900">
 </picture>
 
